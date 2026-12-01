@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_format_invalue",
+  "source_file": "chapter2-p77.sas",
+  "source_blob_sha": "c69c22ccd1a0c6abbb90ff28629ead2d773f08e8",
+  "source_commit": "bea47c03e5bb521b72737a8cc9d95e524a52003d",
+  "notes": "Byte-identical copy of the upstream script; inline cards data, no edits. autoexec only caps input rows."
+}

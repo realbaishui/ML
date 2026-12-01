@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T05:41:37.665802Z",
+  "_captured_run_id": "r_e33276d9427d4b7185bab52badefe559",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.DATE has 4 observations and 10 variables.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 10 variables",
+    "NOTE: There were 4 observations read from the data set WORK.DATE."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

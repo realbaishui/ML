@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_date_diff",
+  "source_file": "chapter2-p71.sas",
+  "source_blob_sha": "a4f933e3d52725d055c85f62288eaf49baf50d1a",
+  "source_commit": "bea47c03e5bb521b72737a8cc9d95e524a52003d",
+  "notes": "Byte-identical copy of the upstream script; inline cards data, no edits. autoexec only caps input rows."
+}

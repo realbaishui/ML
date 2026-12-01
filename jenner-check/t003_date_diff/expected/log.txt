@@ -1,0 +1,33 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data date;
+5          input year1$ month1$ day1$ year2$ month2$ day2$;
+6          date1=mdy(month1,day1,year1);
+7          date2=mdy(month2,day2,year2);
+8          format date1 date2 yymmdd10.;
+9          ydif=yrdif(date1,date2,"actual");     /*��������Ϊ��λ�����ڲ�ֵ*/
+10         ddif=datdif(date1,date2,"actual");    /*��������Ϊ��λ�����ڲ�ֵ*/
+11         cards;
+16         ;
+NOTE: DATA WORK.DATE
+
+NOTE: Processing inline DATALINES (4 lines)
+NOTE: Character values have been converted to numeric values at the places given by: (Line):(Column).
+      6:11   6:18   6:23   7:11   7:18   7:23
+
+NOTE: The data set WORK.DATE has 4 observations and 10 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17         proc print;
+18         run;
+NOTE: PROC PRINT data=WORK.DATE
+
+NOTE: PROC PRINT completed: 4 observations printed, 10 variables
+
+NOTE: There were 4 observations read from the data set WORK.DATE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

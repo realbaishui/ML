@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_retain_firstid",
+  "source_file": "chapter3-p104.sas",
+  "source_blob_sha": "18993afaa942d3ad2d96770a320ec373562c95e7",
+  "source_commit": "bea47c03e5bb521b72737a8cc9d95e524a52003d",
+  "notes": "Byte-identical copy of the upstream script; inline cards data, no edits. autoexec only caps input rows."
+}

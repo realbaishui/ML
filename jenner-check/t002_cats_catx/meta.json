@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cats_catx",
+  "source_file": "chapter2-p65.sas",
+  "source_blob_sha": "b0b625a94acaa318c7d89b83b032dee7151e9937",
+  "source_commit": "bea47c03e5bb521b72737a8cc9d95e524a52003d",
+  "notes": "Byte-identical copy of the upstream script; inline cards data, no edits. autoexec only caps input rows."
+}
