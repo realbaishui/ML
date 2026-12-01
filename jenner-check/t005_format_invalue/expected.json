@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T05:41:42.472769Z",
+  "_captured_run_id": "r_19e8ed64561f4fd286c9cd18edd3cf19",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.AGE has 5 observations and 2 variables.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 2 variables",
+    "NOTE: There were 5 observations read from the data set WORK.AGE."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_aninput_at",
+  "source_file": "chapter2-p52.sas",
+  "source_blob_sha": "4e044085eac6c1244e504d62a34c13ab8f1865fd",
+  "source_commit": "bea47c03e5bb521b72737a8cc9d95e524a52003d",
+  "notes": "Byte-identical copy of the upstream script; inline cards data, no edits. autoexec only caps input rows."
+}

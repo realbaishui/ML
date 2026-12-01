@@ -1,0 +1,49 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data patients;
+5          input id gender age time yymmdd10. sbp;
+6          format time yymmdd10.;
+7          cards;
+15         ;
+NOTE: DATA WORK.PATIENTS
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.PATIENTS has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+16         proc sort;
+17         by id time;                   /*��id��time�������� */
+18         run;
+NOTE: PROC SORT data=WORK.PATIENTS
+
+NOTE: There were 7 observations read from the data set WORK.PATIENTS.
+NOTE: The data set WORK.PATIENTS has 7 observations and 5 variables.
+NOTE: PROC SORT statement used.
+19         data patients;
+20         set patients;
+21         by id;
+22         retain firstsbp;               /*����retain�����firstsbp�����ϸ��۲�ֵ */
+23         if first.id then firstsbp=sbp;    /*��ÿ���˵ĵ�һ���۲⣬��sbpֵ����firstsbp */
+24         difsbp=sbp-firstsbp;          /*����ÿ�β���ֵ���״β���ֵ�Ĳ�ֵ */
+25         proc print;
+NOTE: DATA WORK.PATIENTS
+
+
+NOTE: There were 7 observations read from the data set WORK.PATIENTS.
+NOTE: The data set WORK.PATIENTS has 7 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26         run;
+NOTE: PROC PRINT data=WORK.PATIENTS
+
+NOTE: PROC PRINT completed: 7 observations printed, 7 variables
+
+NOTE: There were 7 observations read from the data set WORK.PATIENTS.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

@@ -1,0 +1,24 @@
+                                                   The Jenner System               05:41 Tuesday, December 1, 2026     1
+
+                                              Obs    gender    id    score
+
+                                               1       M        1      86
+                                               2       M        2      90
+                                               3       M        3      83
+                                               4       M        4      79
+                                               5       F        1      85
+                                               6       F        2      93
+                                               7       F        3      90
+
+                                                   The Jenner System               05:41 Tuesday, December 1, 2026     2
+
+                                           Obs    gender    n    id    score
+
+                                            1       M       4     1      86
+                                            2       M       4     2      90
+                                            3       M       4     3      83
+                                            4       M       4     4      79
+                                            5       F       3     1      85
+                                            6       F       3     2      93
+                                            7       F       3     3      90
+

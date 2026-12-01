@@ -1,0 +1,20 @@
+                                                   The Jenner System               05:41 Tuesday, December 1, 2026     1
+
+                                                    Obs    id    age
+
+                                                     1      1     30
+                                                     2      2     40
+                                                     3      3     50
+                                                     4      4     60
+                                                     5      5     50
+
+                                                   The Jenner System               05:41 Tuesday, December 1, 2026     2
+
+                                                Obs    id    age    ageg
+
+                                                 1      1     36     30
+                                                 2      2     43     40
+                                                 3      3     51     50
+                                                 4      4     60     60
+                                                 5      5     59     50
+

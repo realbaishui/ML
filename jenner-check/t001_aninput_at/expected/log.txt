@@ -1,0 +1,52 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data score;
+5          input gender$ id score;
+6          cards;
+14         ;
+NOTE: DATA WORK.SCORE
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.SCORE has 7 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15         proc print;
+16         run;
+NOTE: PROC PRINT data=WORK.SCORE
+
+NOTE: PROC PRINT completed: 7 observations printed, 3 variables
+
+NOTE: There were 7 observations read from the data set WORK.SCORE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17         data score;
+18         input gender$ n@;
+19         do id=1 to n;
+20         input score@@;
+21         output;
+22         end;
+23         cards;
+26         ;
+NOTE: DATA WORK.SCORE
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: The data set WORK.SCORE has 7 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27         proc print;
+28         run;
+NOTE: PROC PRINT data=WORK.SCORE
+
+NOTE: PROC PRINT completed: 7 observations printed, 4 variables
+
+NOTE: There were 7 observations read from the data set WORK.SCORE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

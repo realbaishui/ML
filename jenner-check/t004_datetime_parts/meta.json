@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_datetime_parts",
+  "source_file": "chapter2-p73.sas",
+  "source_blob_sha": "19bd936de9e3a5776a5ce1efca2d2aad7a52a7eb",
+  "source_commit": "bea47c03e5bb521b72737a8cc9d95e524a52003d",
+  "notes": "Byte-identical copy of the upstream script; inline cards data, no edits. autoexec only caps input rows."
+}

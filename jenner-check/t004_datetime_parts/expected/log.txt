@@ -1,0 +1,33 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data dt;
+5          input dt: ymddttm30.;           /*ָ��dtΪymddttmw.��ʽ */
+6          date=datepart(dt);              /*��ȡdt�����ڲ��� */
+7          time=timepart(dt);              /*��ȡdt��ʱ�䲿�� */
+8          month=month(date);            /*��ȡdate���� */
+9          hour=hour(time);               /*��ȡtime��Сʱ */
+10         format dt datetime30.;           /*ָ��dt�������ʽΪdatetime30. */
+11         format date yymmdd10.;         /*ָ��date�������ʽΪyymmdd10. */
+12         format time time12.;            /*ָ��time�������ʽΪtime12. */
+13         cards;
+17         ;
+NOTE: DATA WORK.DT
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: The data set WORK.DT has 3 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+18         proc print;
+19         run;
+NOTE: PROC PRINT data=WORK.DT
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables
+
+NOTE: There were 3 observations read from the data set WORK.DT.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
